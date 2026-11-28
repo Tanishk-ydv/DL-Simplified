@@ -1,0 +1,5 @@
+field                   expected      actual  match
+data                 SYNTHETIC 4 SYNTHETIC 4  True
+majority_label                 0           0  True
+validation_accuracy          0.0         0.0  True
+test_accuracy                0.5         0.5  True
