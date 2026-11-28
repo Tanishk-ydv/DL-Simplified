@@ -1,0 +1,8 @@
+record_id,split
+t1,train
+t2,train
+t3,train
+t4,train
+t5,validation
+t6,test
+t3,test

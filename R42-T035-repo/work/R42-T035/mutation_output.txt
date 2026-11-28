@@ -1,0 +1,24 @@
+.......F................
+======================================================================
+FAIL: test_values_dtype_shape_per_split (test_pipeline.TestEncoding.test_values_dtype_shape_per_split) (split='train')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/tmp/tmpcv4yhsy7/r42-t035/test_pipeline.py", line 69, in test_values_dtype_shape_per_split
+    self.assertEqual(batch.input_ids.tolist(), exp["input_ids"])
+AssertionError: Lists differ: [[2, 3], [4, 3], [5, 6], [7, 6]] != [[9, 3], [4, 3], [5, 6], [7, 6]]
+
+First differing element 0:
+[2, 3]
+[9, 3]
+
+- [[2, 3], [4, 3], [5, 6], [7, 6]]
+?   ^
+
++ [[9, 3], [4, 3], [5, 6], [7, 6]]
+?   ^
+
+
+----------------------------------------------------------------------
+Ran 24 tests in 0.005s
+
+FAILED (failures=1)
