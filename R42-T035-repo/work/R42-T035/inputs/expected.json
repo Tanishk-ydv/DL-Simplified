@@ -1,0 +1,8 @@
+{
+  "note": "SYNTHETIC pipeline fixture (six fictional records). Not a real SMS corpus; no performance claim.",
+  "vocabulary": {"<pad>": 0, "<unk>": 1, "red": 2, "apple": 3, "green": 4, "blue": 5, "sky": 6, "dark": 7},
+  "max_len": 2,
+  "train": {"record_ids": ["t1", "t2", "t3", "t4"], "input_ids": [[2, 3], [4, 3], [5, 6], [7, 6]], "labels": [1, 1, 0, 0], "lengths": [2, 2, 2, 2], "shape": [4, 2], "dtype": "int64", "unk_count": 0},
+  "validation": {"record_ids": ["t5"], "input_ids": [[2, 1]], "labels": [1], "lengths": [2], "shape": [1, 2], "dtype": "int64", "unk_count": 1},
+  "test": {"record_ids": ["t6"], "input_ids": [[5, 1]], "labels": [0], "lengths": [2], "shape": [1, 2], "dtype": "int64", "unk_count": 1}
+}
