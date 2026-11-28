@@ -1,0 +1,20 @@
+test_main_exit_zero_on_valid_fixture (test_pipeline.CliTests.test_main_exit_zero_on_valid_fixture) ... ok
+test_bad_batch_matches_golden_and_drops_nothing (test_pipeline.FailureTests.test_bad_batch_matches_golden_and_drops_nothing) ... ok
+test_duplicate_record_id_points_to_first (test_pipeline.FailureTests.test_duplicate_record_id_points_to_first) ... ok
+test_empty_and_non_string_ids (test_pipeline.FailureTests.test_empty_and_non_string_ids) ... ok
+test_malformed_label_variants (test_pipeline.FailureTests.test_malformed_label_variants) ... ok
+test_malformed_pixels_variants (test_pipeline.FailureTests.test_malformed_pixels_variants) ... ok
+test_missing_record_id (test_pipeline.FailureTests.test_missing_record_id) ... ok
+test_shuffled_order_keeps_same_failure_set (test_pipeline.FailureTests.test_shuffled_order_keeps_same_failure_set) ... ok
+test_unexpected_field_and_non_mapping (test_pipeline.FailureTests.test_unexpected_field_and_non_mapping) ... ok
+test_fixture_is_labelled_synthetic (test_pipeline.FixtureTests.test_fixture_is_labelled_synthetic) ... ok
+test_fixture_literal_content (test_pipeline.FixtureTests.test_fixture_literal_content) ... ok
+test_splits_are_group_disjoint_and_explicit (test_pipeline.FixtureTests.test_splits_are_group_disjoint_and_explicit) ... ok
+test_valid_fixture_passes_and_matches_golden (test_pipeline.FixtureTests.test_valid_fixture_passes_and_matches_golden) ... ok
+test_group_leakage_detected (test_pipeline.SplitTests.test_group_leakage_detected) ... ok
+test_unassigned_group_and_bad_names (test_pipeline.SplitTests.test_unassigned_group_and_bad_names) ... ok
+
+----------------------------------------------------------------------
+Ran 15 tests in 0.003s
+
+OK

@@ -1,0 +1,365 @@
+{
+ "_comment": "Hand-written expected results. Synthetic data; pipeline verification only.",
+ "valid_fixture": {
+  "n_records": 6,
+  "n_failures": 0,
+  "split_failures": 0,
+  "labels_by_record": {
+   "syn-000": 0,
+   "syn-001": 1,
+   "syn-002": 0,
+   "syn-003": 1,
+   "syn-004": 0,
+   "syn-005": 1
+  }
+ },
+ "bad_batch": {
+  "n_records": 10,
+  "records": [
+   {
+    "record_id": "ok-0",
+    "group_id": "g1",
+    "pixels": [
+     [
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      0,
+      0,
+      0,
+      0
+     ]
+    ],
+    "label": 0
+   },
+   {
+    "group_id": "g1",
+    "pixels": [
+     [
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      0,
+      0,
+      0,
+      0
+     ]
+    ],
+    "label": 0
+   },
+   {
+    "record_id": "bad-label",
+    "group_id": "g1",
+    "pixels": [
+     [
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      0,
+      0,
+      0,
+      0
+     ]
+    ],
+    "label": "1"
+   },
+   {
+    "record_id": "bad-pixel-text",
+    "group_id": "g1",
+    "pixels": [
+     [
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      0,
+      0,
+      "abc",
+      0
+     ],
+     [
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      0,
+      0,
+      0,
+      0
+     ]
+    ],
+    "label": 0
+   },
+   {
+    "record_id": "bad-shape",
+    "group_id": "g1",
+    "pixels": [
+     [
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      0,
+      0,
+      0,
+      0
+     ]
+    ],
+    "label": 0
+   },
+   {
+    "record_id": "dup",
+    "group_id": "g1",
+    "pixels": [
+     [
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      0,
+      0,
+      0,
+      0
+     ]
+    ],
+    "label": 0
+   },
+   {
+    "record_id": "dup",
+    "group_id": "g2",
+    "pixels": [
+     [
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      0,
+      0,
+      0,
+      0
+     ]
+    ],
+    "label": 1
+   },
+   {
+    "record_id": "bad-range",
+    "group_id": "g1",
+    "pixels": [
+     [
+      256,
+      0,
+      0,
+      0
+     ],
+     [
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      0,
+      0,
+      0,
+      0
+     ]
+    ],
+    "label": 0
+   },
+   {
+    "record_id": "bad-float",
+    "group_id": "g1",
+    "pixels": [
+     [
+      0,
+      1.5,
+      0,
+      0
+     ],
+     [
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      0,
+      0,
+      0,
+      0
+     ]
+    ],
+    "label": 0
+   },
+   {
+    "record_id": "no-group",
+    "pixels": [
+     [
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      0,
+      0,
+      0,
+      0
+     ]
+    ],
+    "label": 0
+   }
+  ],
+  "failures": [
+   [
+    "<index 1>",
+    "record_id",
+    "missing required field"
+   ],
+   [
+    "bad-label",
+    "label",
+    "must be an integer (got str: '1')"
+   ],
+   [
+    "bad-pixel-text",
+    "pixels",
+    "pixels[1][2] is not an integer (got str: 'abc')"
+   ],
+   [
+    "bad-shape",
+    "pixels",
+    "has 3 rows, expected 4"
+   ],
+   [
+    "dup",
+    "record_id",
+    "duplicate record_id (first seen at index 5)"
+   ],
+   [
+    "bad-range",
+    "pixels",
+    "pixels[0][0]=256 outside 0..255"
+   ],
+   [
+    "bad-float",
+    "pixels",
+    "pixels[0][1] is not an integer (got float: 1.5)"
+   ],
+   [
+    "no-group",
+    "group_id",
+    "missing required field"
+   ]
+  ]
+ }
+}

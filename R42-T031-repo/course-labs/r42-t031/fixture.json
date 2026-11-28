@@ -1,0 +1,20 @@
+{
+  "_comment": "SYNTHETIC 4x4 grayscale CPU smoke fixture for pipeline verification. NOT Kuzushiji-MNIST; do not use for performance claims.",
+  "synthetic": true,
+  "schema": {"record_id": "non-empty str, unique", "group_id": "non-empty str", "pixels": "4x4 list of int 0..255", "label": "int in {0, 1}"},
+  "records": [
+    {"record_id": "syn-000", "group_id": "grp-A", "label": 0,
+     "pixels": [[0, 0, 0, 0], [0, 0, 0, 0], [0, 0, 0, 0], [0, 0, 0, 0]]},
+    {"record_id": "syn-001", "group_id": "grp-A", "label": 1,
+     "pixels": [[255, 0, 0, 0], [0, 255, 0, 0], [0, 0, 255, 0], [0, 0, 0, 255]]},
+    {"record_id": "syn-002", "group_id": "grp-B", "label": 0,
+     "pixels": [[0, 0, 0, 0], [0, 0, 0, 0], [0, 0, 0, 0], [0, 0, 0, 0]]},
+    {"record_id": "syn-003", "group_id": "grp-B", "label": 1,
+     "pixels": [[255, 0, 0, 0], [0, 255, 0, 0], [0, 0, 255, 0], [0, 0, 0, 255]]},
+    {"record_id": "syn-004", "group_id": "grp-C", "label": 0,
+     "pixels": [[0, 0, 0, 0], [0, 0, 0, 0], [0, 0, 0, 0], [0, 0, 0, 0]]},
+    {"record_id": "syn-005", "group_id": "grp-C", "label": 1,
+     "pixels": [[255, 0, 0, 0], [0, 255, 0, 0], [0, 0, 255, 0], [0, 0, 0, 255]]}
+  ],
+  "splits": {"train": ["grp-A"], "validation": ["grp-B"], "test": ["grp-C"]}
+}
