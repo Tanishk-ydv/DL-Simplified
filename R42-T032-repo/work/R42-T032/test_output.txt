@@ -1,0 +1,19 @@
+test_bad_pixels_and_labels_rejected (test_pipeline.SplitManifestTests.test_bad_pixels_and_labels_rejected) ... ok
+test_deliberately_changed_expectation_is_detected (test_pipeline.SplitManifestTests.test_deliberately_changed_expectation_is_detected) ... ok
+test_duplicate_record_id_rejected (test_pipeline.SplitManifestTests.test_duplicate_record_id_rejected) ... ok
+test_exact_record_ids_per_split (test_pipeline.SplitManifestTests.test_exact_record_ids_per_split) ... ok
+test_fixture_contract (test_pipeline.SplitManifestTests.test_fixture_contract) ... ok
+test_group_isolation (test_pipeline.SplitManifestTests.test_group_isolation) ... ok
+test_group_split_across_sets_rejected (test_pipeline.SplitManifestTests.test_group_split_across_sets_rejected) ... ok
+test_manifest_labelled_synthetic (test_pipeline.SplitManifestTests.test_manifest_labelled_synthetic) ... ok
+test_missing_record_rejected (test_pipeline.SplitManifestTests.test_missing_record_rejected) ... ok
+test_overlapping_group_rejected (test_pipeline.SplitManifestTests.test_overlapping_group_rejected) ... ok
+test_overlapping_record_id_rejected (test_pipeline.SplitManifestTests.test_overlapping_record_id_rejected) ... ok
+test_repeated_runs_identical (test_pipeline.SplitManifestTests.test_repeated_runs_identical) ... ok
+test_splits_disjoint_and_complete (test_pipeline.SplitManifestTests.test_splits_disjoint_and_complete) ... ok
+test_too_few_groups_rejected (test_pipeline.SplitManifestTests.test_too_few_groups_rejected) ... ok
+
+----------------------------------------------------------------------
+Ran 14 tests in 0.002s
+
+OK
