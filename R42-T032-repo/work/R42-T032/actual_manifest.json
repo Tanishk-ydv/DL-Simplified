@@ -1,0 +1,33 @@
+{
+  "note": "SYNTHETIC fixture: pipeline verification only, not evidence of real-world performance and not CIFAR-10.",
+  "seed": 42,
+  "splits": {
+    "test": {
+      "groups": [
+        "g_a"
+      ],
+      "record_ids": [
+        "r001",
+        "r004"
+      ]
+    },
+    "train": {
+      "groups": [
+        "g_b"
+      ],
+      "record_ids": [
+        "r002",
+        "r005"
+      ]
+    },
+    "validation": {
+      "groups": [
+        "g_c"
+      ],
+      "record_ids": [
+        "r003",
+        "r006"
+      ]
+    }
+  }
+}
