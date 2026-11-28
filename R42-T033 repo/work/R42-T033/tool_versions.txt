@@ -1,0 +1,5 @@
+python: Python 3.12.3
+os: Linux 6.18.44-fc-v880
+dependencies: none (standard library only)
+seed: 42
+date: 2026-11-29
