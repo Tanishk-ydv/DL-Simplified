@@ -1,0 +1,17 @@
+test_baseline_on_test_split (test_pipeline.TestFixture.test_baseline_on_test_split) ... ok
+test_literal_fixture (test_pipeline.TestFixture.test_literal_fixture) ... ok
+test_seeded_shuffle_deterministic (test_pipeline.TestFixture.test_seeded_shuffle_deterministic) ... ok
+test_splits_disjoint_and_complete (test_pipeline.TestFixture.test_splits_disjoint_and_complete) ... ok
+test_validation_failures (test_pipeline.TestFixture.test_validation_failures) ... ok
+test_averaging_modes_on_example (test_pipeline.TestMetrics.test_averaging_modes_on_example) ... ok
+test_classification_binary_example (test_pipeline.TestMetrics.test_classification_binary_example) ... ok
+test_macro_differs_from_micro (test_pipeline.TestMetrics.test_macro_differs_from_micro) ... ok
+test_metric_failures (test_pipeline.TestMetrics.test_metric_failures) ... ok
+test_regression_mae (test_pipeline.TestMetrics.test_regression_mae) ... ok
+test_zero_denominator_custom_and_raise (test_pipeline.TestMetrics.test_zero_denominator_custom_and_raise) ... ok
+test_zero_denominator_default_zero (test_pipeline.TestMetrics.test_zero_denominator_default_zero) ... ok
+
+----------------------------------------------------------------------
+Ran 12 tests in 0.001s
+
+OK

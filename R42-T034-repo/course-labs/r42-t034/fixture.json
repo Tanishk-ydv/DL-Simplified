@@ -1,0 +1,13 @@
+{
+  "dataset_note": "SYNTHETIC shape/processing fixture. Not real speech, not the Speech Commands dataset, not meaningful sound classes.",
+  "schema": ["record_id", "group_id", "sample_rate", "samples", "label"],
+  "splits": {"train": ["g0"], "validation": ["g1"], "test": ["g2"]},
+  "records": [
+    {"record_id": "r42t034-000", "group_id": "g0", "sample_rate": 8000, "samples": [0, 0, 0, 0, 0, 0, 0, 0], "label": 0},
+    {"record_id": "r42t034-001", "group_id": "g0", "sample_rate": 8000, "samples": [-1, 1, -1, 1, -1, 1, -1, 1], "label": 1},
+    {"record_id": "r42t034-002", "group_id": "g1", "sample_rate": 8000, "samples": [0, 0, 0, 0, 0, 0, 0, 0], "label": 0},
+    {"record_id": "r42t034-003", "group_id": "g1", "sample_rate": 8000, "samples": [-1, 1, -1, 1, -1, 1, -1, 1], "label": 1},
+    {"record_id": "r42t034-004", "group_id": "g2", "sample_rate": 8000, "samples": [0, 0, 0, 0, 0, 0, 0, 0], "label": 0},
+    {"record_id": "r42t034-005", "group_id": "g2", "sample_rate": 8000, "samples": [-1, 1, -1, 1, -1, 1, -1, 1], "label": 1}
+  ]
+}
