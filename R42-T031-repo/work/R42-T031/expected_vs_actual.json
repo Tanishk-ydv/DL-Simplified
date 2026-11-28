@@ -1,0 +1,100 @@
+{
+ "label": "SYNTHETIC fixture; pipeline verification only, not real-world or Kuzushiji-MNIST performance",
+ "valid_fixture": {
+  "expected": {
+   "n_records": 6,
+   "n_failures": 0
+  },
+  "actual": {
+   "n_records": 6,
+   "n_failures": 0
+  }
+ },
+ "bad_batch": {
+  "expected": [
+   [
+    "<index 1>",
+    "record_id",
+    "missing required field"
+   ],
+   [
+    "bad-label",
+    "label",
+    "must be an integer (got str: '1')"
+   ],
+   [
+    "bad-pixel-text",
+    "pixels",
+    "pixels[1][2] is not an integer (got str: 'abc')"
+   ],
+   [
+    "bad-shape",
+    "pixels",
+    "has 3 rows, expected 4"
+   ],
+   [
+    "dup",
+    "record_id",
+    "duplicate record_id (first seen at index 5)"
+   ],
+   [
+    "bad-range",
+    "pixels",
+    "pixels[0][0]=256 outside 0..255"
+   ],
+   [
+    "bad-float",
+    "pixels",
+    "pixels[0][1] is not an integer (got float: 1.5)"
+   ],
+   [
+    "no-group",
+    "group_id",
+    "missing required field"
+   ]
+  ],
+  "actual": [
+   [
+    "<index 1>",
+    "record_id",
+    "missing required field"
+   ],
+   [
+    "bad-label",
+    "label",
+    "must be an integer (got str: '1')"
+   ],
+   [
+    "bad-pixel-text",
+    "pixels",
+    "pixels[1][2] is not an integer (got str: 'abc')"
+   ],
+   [
+    "bad-shape",
+    "pixels",
+    "has 3 rows, expected 4"
+   ],
+   [
+    "dup",
+    "record_id",
+    "duplicate record_id (first seen at index 5)"
+   ],
+   [
+    "bad-range",
+    "pixels",
+    "pixels[0][0]=256 outside 0..255"
+   ],
+   [
+    "bad-float",
+    "pixels",
+    "pixels[0][1] is not an integer (got float: 1.5)"
+   ],
+   [
+    "no-group",
+    "group_id",
+    "missing required field"
+   ]
+  ]
+ },
+ "match": true
+}
