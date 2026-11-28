@@ -1,0 +1,3 @@
+precision expected 0.5 actual 0.5
+recall    expected 0.5 actual 0.5
+MAE       expected 0.666667 actual 0.666667
