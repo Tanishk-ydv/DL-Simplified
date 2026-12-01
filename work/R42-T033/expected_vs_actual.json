@@ -1,0 +1,64 @@
+{
+  "task": "R42-T033",
+  "synthetic_fixture_notice": "Pipeline verification only; not real Fashion-MNIST performance.",
+  "expected": {
+    "majority_class": 0,
+    "validation_accuracy": 0.0,
+    "test_accuracy": 0.5,
+    "test_predictions": [
+      0,
+      0
+    ]
+  },
+  "actual": {
+    "validation": {
+      "seed": 42,
+      "model": "majority_class_baseline",
+      "synthetic_fixture": true,
+      "real_dataset_claim": false,
+      "majority_class": 0,
+      "train_class_counts": {
+        "0": 2,
+        "1": 1
+      },
+      "heldout_count": 1,
+      "record_ids": [
+        "fmnist_05"
+      ],
+      "truth": [
+        1
+      ],
+      "predictions": [
+        0
+      ],
+      "correct": 0,
+      "accuracy": 0.0
+    },
+    "test": {
+      "seed": 42,
+      "model": "majority_class_baseline",
+      "synthetic_fixture": true,
+      "real_dataset_claim": false,
+      "majority_class": 0,
+      "train_class_counts": {
+        "0": 2,
+        "1": 1
+      },
+      "heldout_count": 2,
+      "record_ids": [
+        "fmnist_03",
+        "fmnist_06"
+      ],
+      "truth": [
+        0,
+        1
+      ],
+      "predictions": [
+        0,
+        0
+      ],
+      "correct": 1,
+      "accuracy": 0.5
+    }
+  }
+}

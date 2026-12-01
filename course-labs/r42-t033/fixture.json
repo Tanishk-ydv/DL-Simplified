@@ -1,0 +1,81 @@
+{
+  "fixture_name": "fashion_mnist_vae_synthetic_smoke",
+  "synthetic": true,
+  "notice": "CPU smoke fixture only; not the real Fashion-MNIST dataset. Baseline metrics verify pipeline wiring only.",
+  "seed": 42,
+  "schema": ["record_id", "group_id", "pixels", "label"],
+  "image_shape": [4, 4],
+  "splits": {
+    "train": ["fmnist_01", "fmnist_02", "fmnist_04"],
+    "validation": ["fmnist_05"],
+    "test": ["fmnist_03", "fmnist_06"]
+  },
+  "records": [
+    {
+      "record_id": "fmnist_01",
+      "group_id": "grp_train_01",
+      "pixels": [
+        [0, 0, 0, 0],
+        [0, 0, 0, 0],
+        [0, 0, 0, 0],
+        [0, 0, 0, 0]
+      ],
+      "label": 0
+    },
+    {
+      "record_id": "fmnist_02",
+      "group_id": "grp_train_02",
+      "pixels": [
+        [0, 0, 0, 0],
+        [0, 0, 0, 0],
+        [0, 0, 0, 0],
+        [0, 0, 0, 0]
+      ],
+      "label": 0
+    },
+    {
+      "record_id": "fmnist_03",
+      "group_id": "grp_test_01",
+      "pixels": [
+        [0, 0, 0, 0],
+        [0, 0, 0, 0],
+        [0, 0, 0, 0],
+        [0, 0, 0, 0]
+      ],
+      "label": 0
+    },
+    {
+      "record_id": "fmnist_04",
+      "group_id": "grp_train_03",
+      "pixels": [
+        [255, 0, 0, 0],
+        [0, 255, 0, 0],
+        [0, 0, 255, 0],
+        [0, 0, 0, 255]
+      ],
+      "label": 1
+    },
+    {
+      "record_id": "fmnist_05",
+      "group_id": "grp_val_01",
+      "pixels": [
+        [255, 0, 0, 0],
+        [0, 255, 0, 0],
+        [0, 0, 255, 0],
+        [0, 0, 0, 255]
+      ],
+      "label": 1
+    },
+    {
+      "record_id": "fmnist_06",
+      "group_id": "grp_test_02",
+      "pixels": [
+        [255, 0, 0, 0],
+        [0, 255, 0, 0],
+        [0, 0, 255, 0],
+        [0, 0, 0, 255]
+      ],
+      "label": 1
+    }
+  ]
+}

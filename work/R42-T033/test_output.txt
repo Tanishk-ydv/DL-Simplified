@@ -1,0 +1,10 @@
+$ python3 -m unittest discover -s course-labs/r42-t033 -p "test_*.py"
+exit_code=0
+test_baseline_fits_only_on_train_and_evaluates_heldout_fixture (test_pipeline.TestMinimalBaselineContract.test_baseline_fits_only_on_train_and_evaluates_heldout_fixture) ... ok
+test_changing_heldout_labels_never_alters_fitted_parameters (test_pipeline.TestMinimalBaselineContract.test_changing_heldout_labels_never_alters_fitted_parameters) ... ok
+test_unfitted_empty_and_contaminated_inputs_fail_explicitly (test_pipeline.TestMinimalBaselineContract.test_unfitted_empty_and_contaminated_inputs_fail_explicitly) ... ok
+
+----------------------------------------------------------------------
+Ran 3 tests in 0.001s
+
+OK
