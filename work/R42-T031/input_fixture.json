@@ -1,0 +1,81 @@
+{
+  "fixture_name": "kuzushiji_mnist_synthetic_smoke",
+  "synthetic": true,
+  "notice": "CPU smoke fixture only; not the real Kuzushiji-MNIST dataset. Do not use for real-world accuracy claims.",
+  "seed": 42,
+  "schema": ["record_id", "group_id", "pixels", "label"],
+  "image_shape": [4, 4],
+  "splits": {
+    "train": ["kmnist_01", "kmnist_04"],
+    "validation": ["kmnist_02", "kmnist_05"],
+    "test": ["kmnist_03", "kmnist_06"]
+  },
+  "records": [
+    {
+      "record_id": "kmnist_01",
+      "group_id": "grp_train_a",
+      "pixels": [
+        [0, 0, 0, 0],
+        [0, 0, 0, 0],
+        [0, 0, 0, 0],
+        [0, 0, 0, 0]
+      ],
+      "label": 0
+    },
+    {
+      "record_id": "kmnist_02",
+      "group_id": "grp_val_a",
+      "pixels": [
+        [0, 0, 0, 0],
+        [0, 0, 0, 0],
+        [0, 0, 0, 0],
+        [0, 0, 0, 0]
+      ],
+      "label": 0
+    },
+    {
+      "record_id": "kmnist_03",
+      "group_id": "grp_test_a",
+      "pixels": [
+        [0, 0, 0, 0],
+        [0, 0, 0, 0],
+        [0, 0, 0, 0],
+        [0, 0, 0, 0]
+      ],
+      "label": 0
+    },
+    {
+      "record_id": "kmnist_04",
+      "group_id": "grp_train_b",
+      "pixels": [
+        [255, 0, 0, 0],
+        [0, 255, 0, 0],
+        [0, 0, 255, 0],
+        [0, 0, 0, 255]
+      ],
+      "label": 1
+    },
+    {
+      "record_id": "kmnist_05",
+      "group_id": "grp_val_b",
+      "pixels": [
+        [255, 0, 0, 0],
+        [0, 255, 0, 0],
+        [0, 0, 255, 0],
+        [0, 0, 0, 255]
+      ],
+      "label": 1
+    },
+    {
+      "record_id": "kmnist_06",
+      "group_id": "grp_test_b",
+      "pixels": [
+        [255, 0, 0, 0],
+        [0, 255, 0, 0],
+        [0, 0, 255, 0],
+        [0, 0, 0, 255]
+      ],
+      "label": 1
+    }
+  ]
+}

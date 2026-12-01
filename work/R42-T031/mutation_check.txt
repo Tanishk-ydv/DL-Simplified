@@ -1,0 +1,15 @@
+Deliberate assertion mutation (len(records)==999) exited with code 1 (non-zero expected).
+..F
+======================================================================
+FAIL: test_valid_synthetic_fixture_passes_and_splits_are_disjoint (test_pipeline.TestKuzushijiSchemaContract.test_valid_synthetic_fixture_passes_and_splits_are_disjoint)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/var/folders/68/y6bfnq3j41967h90qv6k1kn40000gn/T/tmpmpsd5ef9/r42-t031/test_pipeline.py", line 21, in test_valid_synthetic_fixture_passes_and_splits_are_disjoint
+    self.assertEqual(len(self.records), 999)
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: 6 != 999
+
+----------------------------------------------------------------------
+Ran 3 tests in 0.003s
+
+FAILED (failures=1)

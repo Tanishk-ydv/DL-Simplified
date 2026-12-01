@@ -1,0 +1,10 @@
+$ python3 -m unittest discover -s course-labs/r42-t031 -p "test_*.py"
+exit_code=0
+test_cross_split_group_leakage_is_rejected (test_pipeline.TestKuzushijiSchemaContract.test_cross_split_group_leakage_is_rejected) ... ok
+test_missing_id_malformed_fields_and_duplicate_id_reported_without_dropping (test_pipeline.TestKuzushijiSchemaContract.test_missing_id_malformed_fields_and_duplicate_id_reported_without_dropping) ... ok
+test_valid_synthetic_fixture_passes_and_splits_are_disjoint (test_pipeline.TestKuzushijiSchemaContract.test_valid_synthetic_fixture_passes_and_splits_are_disjoint) ... ok
+
+----------------------------------------------------------------------
+Ran 3 tests in 0.001s
+
+OK
