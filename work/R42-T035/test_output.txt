@@ -1,0 +1,10 @@
+$ python3 -m unittest discover -s course-labs/r42-t035 -p "test_*.py"
+exit_code=0
+test_deliberate_contamination_fixture_is_rejected (test_pipeline.TestTextPreprocessingContract.test_deliberate_contamination_fixture_is_rejected) ... ok
+test_training_vocab_unseen_unk_and_tensor_shapes_dtypes (test_pipeline.TestTextPreprocessingContract.test_training_vocab_unseen_unk_and_tensor_shapes_dtypes) ... ok
+test_transform_cannot_fit_or_mutate_vocabulary (test_pipeline.TestTextPreprocessingContract.test_transform_cannot_fit_or_mutate_vocabulary) ... ok
+
+----------------------------------------------------------------------
+Ran 3 tests in 0.001s
+
+OK

@@ -1,0 +1,26 @@
+Deliberate assertion mutation (x_test==[[9,9]]) exited with code 1 (non-zero expected).
+.F.
+======================================================================
+FAIL: test_training_vocab_unseen_unk_and_tensor_shapes_dtypes (test_pipeline.TestTextPreprocessingContract.test_training_vocab_unseen_unk_and_tensor_shapes_dtypes)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/var/folders/68/y6bfnq3j41967h90qv6k1kn40000gn/T/tmp9olzz0f_/r42-t035/test_pipeline.py", line 59, in test_training_vocab_unseen_unk_and_tensor_shapes_dtypes
+    self.assertEqual(x_test.tolist(), [[9, 9]])  # t6: blue cloud -> [blue=3, <UNK>=1]
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: Lists differ: [[3, 1]] != [[9, 9]]
+
+First differing element 0:
+[3, 1]
+[9, 9]
+
+- [[3, 1]]
+?   ^  ^
+
++ [[9, 9]]
+?   ^  ^
+
+
+----------------------------------------------------------------------
+Ran 3 tests in 0.001s
+
+FAILED (failures=1)

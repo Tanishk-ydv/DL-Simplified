@@ -1,0 +1,144 @@
+{
+  "task": "R42-T035",
+  "synthetic_fixture_notice": "Pipeline verification only; not real SMS spam performance.",
+  "expected": {
+    "train": {
+      "X": [
+        [
+          6,
+          2
+        ],
+        [
+          5,
+          2
+        ],
+        [
+          3,
+          7
+        ],
+        [
+          4,
+          7
+        ]
+      ],
+      "y": [
+        1,
+        1,
+        0,
+        0
+      ],
+      "shape": [
+        4,
+        2
+      ],
+      "dtype": "int64"
+    },
+    "validation": {
+      "X": [
+        [
+          6,
+          1
+        ]
+      ],
+      "y": [
+        1
+      ],
+      "shape": [
+        1,
+        2
+      ],
+      "dtype": "int64"
+    },
+    "test": {
+      "X": [
+        [
+          3,
+          1
+        ]
+      ],
+      "y": [
+        0
+      ],
+      "shape": [
+        1,
+        2
+      ],
+      "dtype": "int64"
+    }
+  },
+  "actual": {
+    "vocab": {
+      "<PAD>": 0,
+      "<UNK>": 1,
+      "apple": 2,
+      "blue": 3,
+      "dark": 4,
+      "green": 5,
+      "red": 6,
+      "sky": 7
+    },
+    "train": {
+      "X": [
+        [
+          6,
+          2
+        ],
+        [
+          5,
+          2
+        ],
+        [
+          3,
+          7
+        ],
+        [
+          4,
+          7
+        ]
+      ],
+      "y": [
+        1,
+        1,
+        0,
+        0
+      ],
+      "shape": [
+        4,
+        2
+      ],
+      "dtype": "int64"
+    },
+    "validation": {
+      "X": [
+        [
+          6,
+          1
+        ]
+      ],
+      "y": [
+        1
+      ],
+      "shape": [
+        1,
+        2
+      ],
+      "dtype": "int64"
+    },
+    "test": {
+      "X": [
+        [
+          3,
+          1
+        ]
+      ],
+      "y": [
+        0
+      ],
+      "shape": [
+        1,
+        2
+      ],
+      "dtype": "int64"
+    }
+  }
+}
