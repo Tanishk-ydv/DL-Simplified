@@ -1,0 +1,58 @@
+{
+  "fixture_name": "speech_commands_audio_synthetic_smoke",
+  "synthetic": true,
+  "notice": "Shape/processing fixture only (8-sample waveforms at 8000 Hz), not meaningful sound classes or the real Speech Commands corpus.",
+  "seed": 42,
+  "schema": ["record_id", "group_id", "sample_rate", "samples", "label"],
+  "expected_sample_rate": 8000,
+  "expected_num_samples": 8,
+  "splits": {
+    "train": ["audio_01", "audio_04"],
+    "validation": ["audio_02", "audio_05"],
+    "test": ["audio_03", "audio_06"]
+  },
+  "records": [
+    {
+      "record_id": "audio_01",
+      "group_id": "spk_train_0",
+      "sample_rate": 8000,
+      "samples": [0, 0, 0, 0, 0, 0, 0, 0],
+      "label": 0
+    },
+    {
+      "record_id": "audio_02",
+      "group_id": "spk_val_0",
+      "sample_rate": 8000,
+      "samples": [0, 0, 0, 0, 0, 0, 0, 0],
+      "label": 0
+    },
+    {
+      "record_id": "audio_03",
+      "group_id": "spk_test_0",
+      "sample_rate": 8000,
+      "samples": [0, 0, 0, 0, 0, 0, 0, 0],
+      "label": 0
+    },
+    {
+      "record_id": "audio_04",
+      "group_id": "spk_train_1",
+      "sample_rate": 8000,
+      "samples": [-1, 1, -1, 1, -1, 1, -1, 1],
+      "label": 1
+    },
+    {
+      "record_id": "audio_05",
+      "group_id": "spk_val_1",
+      "sample_rate": 8000,
+      "samples": [-1, 1, -1, 1, -1, 1, -1, 1],
+      "label": 1
+    },
+    {
+      "record_id": "audio_06",
+      "group_id": "spk_test_1",
+      "sample_rate": 8000,
+      "samples": [-1, 1, -1, 1, -1, 1, -1, 1],
+      "label": 1
+    }
+  ]
+}

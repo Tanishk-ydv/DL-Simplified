@@ -1,0 +1,10 @@
+$ python3 -m unittest discover -s course-labs/r42-t034 -p "test_*.py"
+exit_code=0
+test_audio_fixture_contract_and_failure_cases (test_pipeline.TestAudioMetricVerification.test_audio_fixture_contract_and_failure_cases) ... ok
+test_explicit_metric_example_and_independent_cross_check (test_pipeline.TestAudioMetricVerification.test_explicit_metric_example_and_independent_cross_check) ... ok
+test_zero_denominator_and_averaging_behavior (test_pipeline.TestAudioMetricVerification.test_zero_denominator_and_averaging_behavior) ... ok
+
+----------------------------------------------------------------------
+Ran 3 tests in 0.001s
+
+OK

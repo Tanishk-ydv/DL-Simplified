@@ -1,0 +1,15 @@
+Deliberate assertion mutation (precision==0.9) exited with code 1 (non-zero expected).
+.F.
+======================================================================
+FAIL: test_explicit_metric_example_and_independent_cross_check (test_pipeline.TestAudioMetricVerification.test_explicit_metric_example_and_independent_cross_check)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/var/folders/68/y6bfnq3j41967h90qv6k1kn40000gn/T/tmp0cs3oavq/r42-t034/test_pipeline.py", line 28, in test_explicit_metric_example_and_independent_cross_check
+    self.assertAlmostEqual(primary["precision"], 0.9, places=12)
+    ~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: 0.5 != 0.9 within 12 places (0.4 difference)
+
+----------------------------------------------------------------------
+Ran 3 tests in 0.001s
+
+FAILED (failures=1)
