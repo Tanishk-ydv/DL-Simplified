@@ -1,0 +1,76 @@
+{
+  "fixture_name": "cifar10_ablation_synthetic_smoke",
+  "synthetic": true,
+  "notice": "CPU smoke fixture only; not the real CIFAR-10 dataset. Results are pipeline verification only.",
+  "seed": 42,
+  "schema": ["record_id", "group_id", "pixels", "label"],
+  "image_shape": [4, 4],
+  "records": [
+    {
+      "record_id": "cifar_01",
+      "group_id": "grp_a",
+      "pixels": [
+        [0, 0, 0, 0],
+        [0, 0, 0, 0],
+        [0, 0, 0, 0],
+        [0, 0, 0, 0]
+      ],
+      "label": 0
+    },
+    {
+      "record_id": "cifar_02",
+      "group_id": "grp_b",
+      "pixels": [
+        [0, 0, 0, 0],
+        [0, 0, 0, 0],
+        [0, 0, 0, 0],
+        [0, 0, 0, 0]
+      ],
+      "label": 0
+    },
+    {
+      "record_id": "cifar_03",
+      "group_id": "grp_c",
+      "pixels": [
+        [0, 0, 0, 0],
+        [0, 0, 0, 0],
+        [0, 0, 0, 0],
+        [0, 0, 0, 0]
+      ],
+      "label": 0
+    },
+    {
+      "record_id": "cifar_04",
+      "group_id": "grp_d",
+      "pixels": [
+        [255, 0, 0, 0],
+        [0, 255, 0, 0],
+        [0, 0, 255, 0],
+        [0, 0, 0, 255]
+      ],
+      "label": 1
+    },
+    {
+      "record_id": "cifar_05",
+      "group_id": "grp_e",
+      "pixels": [
+        [255, 0, 0, 0],
+        [0, 255, 0, 0],
+        [0, 0, 255, 0],
+        [0, 0, 0, 255]
+      ],
+      "label": 1
+    },
+    {
+      "record_id": "cifar_06",
+      "group_id": "grp_f",
+      "pixels": [
+        [255, 0, 0, 0],
+        [0, 255, 0, 0],
+        [0, 0, 255, 0],
+        [0, 0, 0, 255]
+      ],
+      "label": 1
+    }
+  ]
+}

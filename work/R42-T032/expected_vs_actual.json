@@ -1,0 +1,50 @@
+{
+  "task": "R42-T032",
+  "synthetic_fixture_notice": "Pipeline verification only; not real CIFAR-10 performance.",
+  "expected": {
+    "deterministic_repeat_match": true,
+    "split_sizes": {
+      "train": 2,
+      "validation": 2,
+      "test": 2
+    },
+    "disjoint_records": true,
+    "disjoint_groups": true
+  },
+  "actual": {
+    "deterministic_repeat_match": true,
+    "manifest": {
+      "seed": 42,
+      "strategy": "group_isolated",
+      "synthetic_fixture": true,
+      "splits": {
+        "train": [
+          "cifar_04",
+          "cifar_05"
+        ],
+        "validation": [
+          "cifar_01",
+          "cifar_02"
+        ],
+        "test": [
+          "cifar_03",
+          "cifar_06"
+        ]
+      },
+      "groups": {
+        "train": [
+          "grp_d",
+          "grp_e"
+        ],
+        "validation": [
+          "grp_a",
+          "grp_b"
+        ],
+        "test": [
+          "grp_c",
+          "grp_f"
+        ]
+      }
+    }
+  }
+}

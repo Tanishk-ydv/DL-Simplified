@@ -1,0 +1,10 @@
+$ python3 -m unittest discover -s course-labs/r42-t032 -p "test_*.py"
+exit_code=0
+test_chronological_time_series_splits_and_leakage_rejection (test_pipeline.TestSplitManifestLeakage.test_chronological_time_series_splits_and_leakage_rejection) ... ok
+test_deterministic_disjoint_manifest_across_repeated_runs (test_pipeline.TestSplitManifestLeakage.test_deterministic_disjoint_manifest_across_repeated_runs) ... ok
+test_overlapping_record_ids_and_group_ids_are_rejected (test_pipeline.TestSplitManifestLeakage.test_overlapping_record_ids_and_group_ids_are_rejected) ... ok
+
+----------------------------------------------------------------------
+Ran 3 tests in 0.001s
+
+OK
